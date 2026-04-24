@@ -1,0 +1,14 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #222;
+}
+
+#gameCanvas {
+    background-color: #438e3e; /* 잔디색 */
+    border: 5px solid white;
+    border-radius: 10px;
+}
